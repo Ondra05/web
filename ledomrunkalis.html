@@ -69,6 +69,7 @@ footer{border-top:1px solid var(--ln);text-align:center;padding:2.5rem 5vw 3rem;
 .hero svg.bg{opacity:.75;transform:scale(1.02);animation:zm2 40s ease-in-out infinite alternate}@keyframes zm2{to{transform:scale(1.1)}}
 .icefix{position:fixed;inset:0;z-index:-1;pointer-events:none}.icefix svg{width:100%;height:100%}@keyframes spin{to{transform:rotate(360deg)}}
 html{scroll-snap-type:y proximity}.note,.hero{scroll-snap-align:start}
+@media(pointer:coarse){html{scroll-snap-type:none}}
 #nl>.note:first-child,#tl>.note:first-child{scroll-snap-align:none}
 .nx{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:54px;height:54px;border-radius:50%;font-size:1.4rem;line-height:1;color:#fff;background:linear-gradient(135deg,rgba(255,255,255,.2),rgba(255,255,255,.04));backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:3px solid rgba(255,255,255,.4);box-shadow:inset 0 2px 0 rgba(255,255,255,.4),0 10px 30px rgba(0,0,0,.5),0 0 0 1px var(--ac);cursor:pointer;z-index:3;animation:bob 2s ease-in-out infinite;transition:border-color .3s}
 .nx:hover{border-color:var(--ac)}@keyframes bob{50%{transform:translate(-50%,8px)}}
