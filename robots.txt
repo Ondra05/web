@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://niclol.eu/sitemap.xml
+Sitemap: https://niclol.eu/sitemap-niclol.xml
